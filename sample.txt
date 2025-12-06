@@ -1,0 +1,4 @@
+line1: Hello this is a file handling example.
+line2: Demonstrating readline() and readlines().
+line3: This is a third line.
+Line 4: this is added later using append mode.

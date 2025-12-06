@@ -1,0 +1,41 @@
+import turtle
+screen = turtle.Screen()
+screen.title("Indian Tricolour Flag")
+screen.bgcolor("white")
+
+pen = turtle.Turtle()
+pen.speed(0)
+
+def draw_rectangle(color,y):
+    pen.penup()
+    pen.goto(-150, y)
+    pen.color(color)
+    pen.begin_fill()
+    for _ in range(2):
+        pen.forward(300)
+        pen.right(90)
+        pen.forward(40)
+        pen.right(90)
+    pen.end_fill()
+
+draw_rectangle("#FF9933",80)
+draw_rectangle("white",40)
+draw_rectangle("#138808", 0)
+
+pen.penup()
+pen.goto(0, 20)
+pen.setheading(0)
+pen.pendown()
+pen.color("navy")
+pen.circle(20)
+
+for _ in range(24):
+    pen.penup()
+    pen.goto(0, 20)
+    pen.setheading(_ * 15)
+    pen.pendown() 
+    pen.forward(20)
+
+pen.hideturtle()
+turtle.done()    
+
